@@ -1,9 +1,9 @@
 # last-100-dollars
 
-With my last $100 I would buy a domain, a notebook, and one good meal, because ideas need a home, a witness, and a reason to keep going.
+[![make.fun](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/yangzihao-makefun/last-100-dollars/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/leaderboard)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/yangzihao-makefun/last-100-dollars/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 
-Bounty: https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574
+A make.fun bounty entry for [u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574).
 
-![badge](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574.svg)
-![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/yangzihao-makefun/last-100-dollars/rank.svg)
-![reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/yangzihao-makefun/last-100-dollars/reward.svg)
+Run: `python3 main.py`
